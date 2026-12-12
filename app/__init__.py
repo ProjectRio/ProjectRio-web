@@ -64,6 +64,7 @@ def init_app():
         from .views import reverify_emails
         from .views import db_manage
         from .views import status
+        from .repairs import cli as repairs_cli
         # from .views import log
 
         # Create a cron trigger for running every minute
